@@ -22,6 +22,7 @@ public class Order {
     public int getTotal() {
         return total;
     }
+
 }
 
 
